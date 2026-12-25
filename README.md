@@ -26,7 +26,7 @@
 | 🤖 GenAI & Agentic AI | 🔄 Delivery Transformation | ⚙️ Automation & SRE |
 |---|---|---|
 | Enterprise GenAI deployment | Programme & delivery leadership | AD / AMS modernisation |
-| AI product building | SAFe / Agile transformation | Automation architecture & coaching |
+| NGO storefronting | SAFe / Agile transformation | Automation architecture & coaching |
 
 ---
 
@@ -46,8 +46,8 @@
 
 | Project | What it does |
 |---|---|
-| [**prasanna-portfolio**](https://github.com/PrasannaRamalingam/prasanna-portfolio) | Portfolio — JD Fit Analyzer & voice avatar |
-| [**karigari**](https://github.com/PrasannaRamalingam/karigari) | AI product build |
+| [**prasanna-portfolio**](https://github.com/PrasannaRamalingam/prasanna-portfolio) | My portfolio — JD Fit Analyzer & voice avatar |
+| [**karigari**](https://github.com/PrasannaRamalingam/karigari) | NGO storefront |
 | [**SLA-Breach-Predictor**](https://github.com/PrasannaRamalingam/SLA-Breach-Predictor) | Predict SLA breaches before they happen |
 | [**Runbook-Generator**](https://github.com/PrasannaRamalingam/Runbook-Generator) | Generate ops runbooks |
 | [**OpsDNA**](https://github.com/PrasannaRamalingam/OpsDNA) | Operations intelligence |
